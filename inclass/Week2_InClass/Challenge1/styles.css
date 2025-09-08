@@ -1,0 +1,101 @@
+/* styles.css - Challenge #1 (Skeleton) */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: aliceblue;
+    color: black;
+    margin: 0;
+}
+
+.container{
+    /* text-align: center;
+    display: block; */
+    max-width: 800px;
+    padding: 24px;
+    margin: 0 auto;
+}
+
+h1, span .park-name{
+    text-align: center;
+    font-size: 40px;
+    color:darkred;
+    font-weight: bold;
+    margin: 0 0 8px 0;
+}
+
+.tagline{
+    color: grey;
+    font-style: italic;
+    text-align: center;
+    margin: 0 0 24px 0;
+}
+
+.about h2{
+    text-align: left;
+    font-size: 30px;
+}
+
+.about{
+    text-align: left;
+}
+
+.mascot-placeholder{
+    text-align: center;
+}
+
+img{
+    width: 300px;
+
+    background-color: white;
+    border: 3px solid black;
+    border-radius: 10px;
+
+    display: block;
+    margin: auto;
+}
+
+.actions {
+    text-align: center;
+    margin: 12px 0 28px 0;
+}
+
+button{
+    padding: 10px;
+    color: white;
+    font-weight: bold;
+    border-radius: 10px;
+    
+}
+
+.buy-tickets{
+    background-color: olive;
+    box-shadow: 0 2px 12px rgb(0, 229, 255);
+    transition: background 120ms ease, transform 80ms ease;
+    margin-right: 20px;
+    margin-bottom: 20px;
+}
+
+.buy-tickets:hover{
+    background-color: green;
+    cursor: pointer;
+    transform: translateY(-1px);
+}
+
+.make-donation{
+    background-color: plum;
+    box-shadow: 0 2px 12px rgb(245, 3, 216);
+    transition: background 120ms ease, transform 80ms ease;
+}
+
+.make-donation:hover{
+
+    background-color: #131e99;
+    cursor: pointer;
+    transform: translateY(-1px);
+}
+
+footer{
+    text-align: center;
+    font-size: small;
+    color: gray;
+    border-top: 1px solid #e7e7e7;
+}

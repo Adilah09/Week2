@@ -1,0 +1,28 @@
+.block{
+    background-color: aqua;
+    /* margin-top: 6px;
+    margin-bottom: 6px;
+    margin-left: 0px;
+    margin-right: 0px; */
+
+    display: block;
+    margin: 6px 0px;
+    width: 100px;
+    height: 80px;
+}
+
+.inline-demo{
+    display: inline;
+    background-color: pink;
+    margin: 6px 0px;
+    width: 100px;
+    height: 80px;
+}
+
+.inline-block{
+    display: inline-block;
+    background-color: pink;
+    margin: 6px 0px;
+    width: 100px;
+    height: 80px;
+}
